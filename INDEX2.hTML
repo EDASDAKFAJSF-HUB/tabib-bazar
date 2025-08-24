@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارت داروی واقعی و شاخ</title>
+<style>
+  body, html{
+    font-family: IRANSans, Vazirmatn, Segoe UI, sans-serif;
+    background: #0e1320;
+    color: #e9eef5;
+    margin:0;
+    padding:12px;
+  }
+
+  /* کانتینر اصلی کارت‌ها */
+  .drug-container {
+    display: flex;
+    flex-direction: column; /* کارت‌ها زیر هم */
+    gap: 20px;              /* فاصله بین کارت‌ها */
+    align-items: center;    /* وسط چین کارت‌ها */
+  }
+
+  .drug-card{
+    width:100%; max-width:400px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(16px);
+    border-radius:24px;
+    box-shadow:0 14px 40px rgba(0,0,0,0.4);
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.15);
+    transition: transform .3s, box-shadow .3s;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .drug-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 50px rgba(0,0,0,0.5);
+  }
+
+  .drug-image{ width:100%; height:230px; object-fit:contain; background:#111; }
+  .drug-content{ padding:20px; }
+  .drug-title{ font-size:1.35rem; font-weight:800; margin-bottom:6px; }
+  .drug-subtitle{ font-size:.88rem; color:#a0aec0; margin-bottom:12px; }
+  .drug-desc{ font-size:.95rem; line-height:1.6; margin-bottom:18px; }
+  .drug-info{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:18px; }
+  .info-item{ display:flex; align-items:center; gap:8px; font-size:.85rem; background: rgba(255,255,255,0.08); border-radius:16px; padding:8px 12px; }
+  .info-item svg{ width:20px; height:20px; flex-shrink:0; }
+  .drug-footer{ display:flex; flex-direction:column; gap:10px; }
+  .drug-btn{ display:flex; align-items:center; justify-content:center; gap:8px; padding:12px 16px; border-radius:999px; background:linear-gradient(135deg,#25D366,#128C7E); border:none; cursor:pointer; font-weight:700; color:#fff; text-decoration:none; transition: transform .2s; }
+  .drug-btn:hover{ transform:scale(1.05); }
+  .drug-btn svg{ width:22px; height:22px; }
+
+  /* ریسپانسیو موبایل */
+  @media (max-width: 480px){
+    .drug-card{ max-width: 100%; }
+    .drug-info{ grid-template-columns: 1fr; } /* ستون‌ها زیر هم */
+  }
+</style>
+</head>
+<body>
+
+<div class="drug-container">
+  <!-- کارت نمونه -->
+  <div class="drug-card">
+    <img src="IMG2/WhatsApp Image 2025-08-24 at 07.39.05_47cfa26d.jpg" alt="Amoxicillin" class="drug-image">
+    <div class="drug-content">
+      <div class="drug-title">آموکسی‌سیلین ۵۰۰mg</div>
+      <div class="drug-subtitle">Amoxicillin 500mg | Capsule</div>
+      <div class="drug-desc">
+        آموکسی‌سیلین یک آنتی‌بیوتیک از خانواده پنی‌سیلین‌هاست که برای درمان انواع عفونت‌ها مانند عفونت گوش، گلو، بینی، دندان، پوست و مجاری ادراری استفاده می‌شود. <br>
+        Amoxicillin is a penicillin-type antibiotic used to treat various infections such as ear, throat, nasal, dental, skin, and urinary tract infections.
+      </div>
+      <div class="drug-info">
+        <div class="info-item">500mg هر ۸ ساعت | 500mg every 8h</div>
+        <div class="info-item">کپسول | Capsule</div>
+        <div class="info-item"> کامپنی فروشنده| al nor tabi </div>
+        <div class="info-item">آنتی‌بیوتیک | Antibiotic</div>
+        <div class="info-item"> موجود در انبار | in stoke </div>
+        <div class="info-item">کامپنی سازند ه | X90z daro</div>
+      </div>
+      <div class="drug-footer">
+        <a class="drug-btn" href="https://wa.me/93701387989?text=سلام%20من%20توسط%20Tabib%20Bazar%20با%20شما%20در%20ارتباط%20هستم%20و%20میخواهم%20دارو%20خریداری%20کنم.%20لطفاً%20راهنمایی%20کنید%20که%20چگونه%20می‌توانم%20سفارش%20دهیم.%20داروی%20مورد%20نظر%20من%20آیبوپروفن%20200mg%20است." 
+   target="_blank">
+سفارش در واتساپ | Order via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- کارت دوم و بعدی -->
+  <div class="drug-card">
+<div class="drug-container">
+  <!-- کارت جدید: پاراستامول -->
+  <div class="drug-card">
+    <img src="IMG2/WhatsApp Image 2025-08-24 at 07.44.01_87ff0f54.jpg" alt="Paracetamol" class="drug-image">
+    <div class="drug-content">
+      <div class="drug-title">پاراستامول ۵۰۰mg</div>
+      <div class="drug-subtitle">Paracetamol 500mg | Tablet</div>
+      <div class="drug-desc">
+        پاراستامول یک مسکن و تب‌بر رایج است که برای کاهش درد و تب مورد استفاده قرار می‌گیرد. <br>
+        Paracetamol is a common pain reliever and fever reducer used to alleviate mild to moderate pain and reduce fever.
+      </div>
+      <div class="drug-info">
+        <div class="info-item">500mg هر ۶ ساعت | 500mg every 6h</div>
+        <div class="info-item">قرص | Tablet</div>
+        <div class="info-item">نسخه‌ای | Prescription</div>
+        <div class="info-item">مسکن | Analgesic</div>
+        <div class="info-item">۳۰ افغانی | 30 AFN</div>
+        <div class="info-item">موجود در انبار | In Stock</div>
+      </div>
+      <div class="drug-footer">
+        <a class="drug-btn" href="https://wa.me/93701387989" target="_blank">سفارش در واتساپ | Order via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>  
+  </div>
+
+  
+
+<div class="drug-card">
+<div class="drug-container">
+  <!-- کارت جدید: ایبوپروفن -->
+  <div class="drug-card">
+    <img src="IMG2/WhatsApp Image 2025-08-24 at 07.47.11_1a12ffab.jpg" alt="Ibuprofen" class="drug-image">
+    <div class="drug-content">
+      <div class="drug-title">ایبوپروفن ۲۰۰mg</div>
+      <div class="drug-subtitle">Ibuprofen 200mg | Tablet</div>
+      <div class="drug-desc">
+        ایبوپروفن یک داروی ضد التهاب غیر استروئیدی (NSAID) است که برای کاهش درد، التهاب و تب استفاده می‌شود. <br>
+        Ibuprofen is a non-steroidal anti-inflammatory drug (NSAID) used to reduce pain, inflammation, and fever.
+      </div>
+      <div class="drug-info">
+        <div class="info-item">200mg هر ۸ ساعت | 200mg every 8h</div>
+        <div class="info-item">قرص | Tablet</div>
+        <div class="info-item">نسخه‌ای | Prescription</div>
+        <div class="info-item">ضد التهاب | Anti-inflammatory</div>
+        <div class="info-item">۴۰ افغانی | 40 AFN</div>
+        <div class="info-item">موجود در انبار | In Stock</div>
+      </div>
+      <div class="drug-footer">
+        <a class="drug-btn" href="https://wa.me/93701387989?text=سلام%20من%20توسط%20Tabib%20Bazar%20با%20شما%20در%20ارتباط%20هستم%20و%20میخواهم%20دارو%20خریداری%20کنم.%20لطفاً%20راهنمایی%20کنید%20که%20چگونه%20می‌توانم%20سفارش%20دهیم.%20داروی%20مورد%20نظر%20من%20آیبوپروفن%20200mg%20است."  target="_blank">سفارش در واتساپ | Order via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  </div>
+</body>
+</html>
